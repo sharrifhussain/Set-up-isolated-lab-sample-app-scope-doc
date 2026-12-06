@@ -1,0 +1,55 @@
+
+PROJECT: Local Microfinance Demo Application
+INTERN: [Write Your Full Name]
+DATE: [Write Current Date]
+
+1. PURPOSE
+
+The purpose of this project is to create an isolated
+local microfinance web application for educational
+cybersecurity testing and learning.
+
+2. AUTHORIZED SCOPE
+
+Testing is authorized only against the locally hosted
+Flask application running at:
+
+http://127.0.0.1:5000
+
+Authorized application components:
+
+- User Registration
+- User Login
+- Borrower Listing
+- Borrower Profile Pages
+- Sample JSON Borrower Data
+
+3. TESTING LIMITATIONS
+
+- Testing is restricted to this local lab.
+- No external websites or production systems
+  are included.
+- No real customer or financial data will be used.
+- No testing against third-party systems is allowed.
+- No unauthorized access to external networks
+  or applications is permitted.
+
+4. AUTHORIZATION
+
+I confirm that this lab was created for educational
+purposes and that I am authorized to test only the
+application running within this local environment.
+
+5. TESTING BOUNDARY
+
+Authorized Target: 127.0.0.1
+Port: 5000
+Application: Flask Microfinance Demo
+
+6. SIGNATURE
+
+Intern Name: [Your Full Name]
+
+Signature: ______________________
+
+Date: ___________________________

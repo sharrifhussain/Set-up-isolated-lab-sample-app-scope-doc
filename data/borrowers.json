@@ -1,0 +1,63 @@
+
+[
+    {
+        "borrower_id": 1,
+        "name": "Ali Ahmed",
+        "loan_amount": 50000,
+        "status": "Active"
+    },
+    {
+        "borrower_id": 2,
+        "name": "Sara Khan",
+        "loan_amount": 75000,
+        "status": "Active"
+    },
+    {
+        "borrower_id": 3,
+        "name": "Usman Malik",
+        "loan_amount": 30000,
+        "status": "Pending"
+    },
+    {
+        "borrower_id": 4,
+        "name": "Ayesha Noor",
+        "loan_amount": 60000,
+        "status": "Active"
+    },
+    {
+        "borrower_id": 5,
+        "name": "Hassan Raza",
+        "loan_amount": 90000,
+        "status": "Pending"
+    },
+    {
+        "borrower_id": 6,
+        "name": "Fatima Ali",
+        "loan_amount": 40000,
+        "status": "Active"
+    },
+    {
+        "borrower_id": 7,
+        "name": "Bilal Ahmed",
+        "loan_amount": 55000,
+        "status": "Closed"
+    },
+    {
+        "borrower_id": 8,
+        "name": "Zainab Shah",
+        "loan_amount": 80000,
+        "status": "Active"
+    },
+    {
+        "borrower_id": 9,
+        "name": "Hamza Tariq",
+        "loan_amount": 25000,
+        "status": "Pending"
+    },
+    {
+        "borrower_id": 10,
+        "name": "Maryam Iqbal",
+        "loan_amount": 100000,
+        "status": "Active"
+    }
+]
